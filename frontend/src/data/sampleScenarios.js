@@ -1,0 +1,40 @@
+/**
+ * SAMPLE / DEMO SCENARIOS (Clearly separated from Verified Pune Metro Data)
+ *
+ * Pre-filled sample commuter scenarios for testing the Missed Stop Recovery UI.
+ */
+
+export const SAMPLE_SCENARIOS = [
+  {
+    id: 'sample-missed-purple',
+    label: 'Missed Shivaji Nagar (at Mandai)',
+    destinationStationId: 'shivaji-nagar',
+    currentStationId: 'mandai',
+    currentLineId: 'purple',
+    travelDirection: 'forward',
+  },
+  {
+    id: 'sample-missed-interchange',
+    label: 'Missed Civil Court Interchange (at Pune Railway Station)',
+    destinationStationId: 'mandai',
+    currentStationId: 'pune-railway-station',
+    currentLineId: 'aqua',
+    travelDirection: 'forward',
+  },
+  {
+    id: 'sample-approaching-purple',
+    label: 'Approaching Swargate (at Khadki)',
+    destinationStationId: 'swargate',
+    currentStationId: 'khadki',
+    currentLineId: 'purple',
+    travelDirection: 'forward',
+  },
+  {
+    id: 'sample-crossline-approaching',
+    label: 'Transfer Needed: Deccan Gymkhana → Mandai',
+    destinationStationId: 'mandai',
+    currentStationId: 'deccan-gymkhana',
+    currentLineId: 'aqua',
+    travelDirection: 'forward',
+  },
+];
