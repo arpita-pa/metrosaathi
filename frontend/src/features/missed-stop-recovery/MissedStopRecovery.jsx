@@ -130,7 +130,7 @@ export default function MissedStopRecovery() {
     } catch (error) {
       setErrorMessage(
         error.message ||
-          'Could not connect to the MetroSaathi backend. Make sure the Node.js server is running on port 5000.'
+          'Could not connect to the MetroSaathi server. Please check your connection and try again.'
       );
     } finally {
       setIsLoading(false);
